@@ -1,6 +1,75 @@
 Tested Environment
 ================================================================================
 
+1.5.1.RELEASE  (2018-03-09)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.3 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 8.5.20
+     - PostgreSQL 9.6.5
+     - OpenJDK 8u151
+     - Firefox ESR 38 (38.8.0)
+     - Postfix 2.10.1 + Dovecot 2.2.10
+     - ActiveMQ 5.14.5
+
+1.4.2.RELEASE  (2018-03-09)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.3 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 8.5.20
+     - PostgreSQL 9.6.5
+     - OpenJDK 8u151
+     - Firefox ESR 38 (38.8.0)
+     - Postfix 2.10.1 + Dovecot 2.2.10
+     - ActiveMQ 5.14.5
+
+1.4.1.RELEASE  (2017-11-27)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.2 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 8.5.9
+     - PostgreSQL 9.6.1
+     - OpenJDK 8u111
+     - Firefox ESR 38 (38.5.0)
+     - Postfix 2.10.1 + Dovecot 2.1.10
+     - ActiveMQ 5.13.4
+
 1.4.0.RELEASE  (2017-05-31)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS

@@ -1,6 +1,23 @@
 Tested Environment
 ================================================================================
 
+1.6.1.RELEASE  (2019-03-26)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+   * - Tomcat 9.0.10
+     - PostgreSQL 10.2
+     - OpenJDK 1.8.0.161
+   * - Tomcat 9.0.10
+     - PostgreSQL 10.2
+     - OpenJDK 11.0.2
+
 1.5.1.RELEASE  (2018-03-09)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS

@@ -1,6 +1,26 @@
 Tested Environment
 ================================================================================
 
+1.7.0.RELEASE  (2020-06-29)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0)
+     - Postfix 3.4.7 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+
 1.6.1.RELEASE  (2019-03-26)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tested under the following combinations:

@@ -1,6 +1,46 @@
 Tested Environment
 ================================================================================
 
+1.8.0.RELEASE  (2021-03-31)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.41
+     - PostgreSQL 12.4
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+
+1.7.2.RELEASE  (2021-03-31)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.41
+     - PostgreSQL 11.9
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+
 1.7.0.RELEASE  (2020-06-29)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tested under the following combinations:

@@ -1,6 +1,126 @@
 Tested Environment
 ================================================================================
 
+1.8.1.SP1.RELEASE  (2022-04-18)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.55
+     - PostgreSQL 13.5
+     - Red Hat OpenJDK 11.0.13
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+
+1.8.0.SP1.RELEASE  (2022-04-18)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.41
+     - PostgreSQL 12.4
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+
+1.7.2.SP1.RELEASE  (2022-04-18)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.41
+     - PostgreSQL 11.9
+     - Red Hat OpenJDK 11.0.9
+     - Firefox ESR 78 (78.4.0esr)
+     - Postfix 3.5.7 + Dovecot 2.3.11.3
+     - ActiveMQ 5.16.0
+
+1.7.1.SP1.RELEASE  (2022-04-18)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0esr)
+     - Postfix 3.4.3 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+
+1.7.0.SP1.RELEASE  (2022-04-18)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.30
+     - PostgreSQL 11.5
+     - Red Hat OpenJDK 11.0.5
+     - Firefox ESR 68 (68.2.0esr)
+     - Postfix 3.4.3 + Dovecot 2.3.7
+     - ActiveMQ 5.15.11
+
+1.8.1.RELEASE  (2022-03-30)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+     - Web Browser
+     - Mail Server
+     - Message Queue
+   * - Tomcat 9.0.55
+     - PostgreSQL 13.5
+     - Red Hat OpenJDK 11.0.13
+     - Firefox ESR 91 (91.3.0esr)
+     - Postfix 3.6.3 + Dovecot 2.3.16
+     - ActiveMQ 5.16.3
+
 1.8.0.RELEASE  (2021-03-31)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tested under the following combinations:
